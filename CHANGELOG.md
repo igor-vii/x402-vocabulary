@@ -1,5 +1,14 @@
 # Changes
 
+## 1.1 (draft)
+
+| Change | Why |
+|---|---|
+| 1.1 No answer names its time limit: 5 seconds for the unpaid call | "In time" had no number, so two instruments could class the same slow reply differently. |
+| 1.7 Identity asked before price added | Some routes answer every unpaid call with 401 and ask for an identity before any price. That is neither 1.2 nor a failure of the service. |
+| 1.4 and 3.2 say how `upto` offers are read | An `upto` quote names a maximum, not a price: a buyer that pays only `exact` cannot buy it (1.4, buyer-side), and 3.2 compares maximums. |
+| 4.2 covers a reference that needs a login or a second payment | A job reference that an anonymous buyer cannot follow yields no result for that buyer. |
+
 ## 1.0 (2026-11-16)
 
 The first published version. It follows draft 0.1, written by nohumans.directory. The changes from that draft:
