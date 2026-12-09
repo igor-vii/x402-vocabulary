@@ -2,7 +2,7 @@
 
 A shared vocabulary for why x402 calls fail, ordered by the stage at which the call stopped, from the first unpaid call to delivery after payment. It is meant to be used by anyone who measures x402 calls, so that two usages of the same word mean the same thing.
 
-- [The vocabulary](VOCABULARY.md): terms, principles and failure modes. Current version: 1.0 (1.1 in draft).
+- [The vocabulary](VOCABULARY.md): terms, principles and failure modes. Current version: 1.1.
 - [Changes](CHANGELOG.md)
 
 ## How this list is kept
