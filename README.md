@@ -14,3 +14,12 @@ A shared vocabulary for why x402 calls fail, ordered by the stage at which the c
 - Licence: [CC-BY 4.0](LICENSE).
 - The list holds terms, principles and failure modes only: no figures and no data about any seller. Each maintainer publishes its own numbers under its own name and cites the version it used.
 - Once both maintainers have cited a numbered version, the list is offered to the x402 Foundation as a proposed vocabulary. If the Foundation accepts it, the list moves there.
+
+## Maintainers
+
+| Maintainer | GitHub |
+|---|---|
+| [nohumans.directory](https://nohumans.directory) | [@jalcodev](https://github.com/jalcodev) |
+| [probe402](https://probe402.com) | [@zacharybucheister](https://github.com/zacharybucheister) |
+
+Changes come by pull request. Each change goes in when both maintainers agree: the branch rule on `main` asks for the approval of the maintainer who did not propose it ([CODEOWNERS](.github/CODEOWNERS)).
