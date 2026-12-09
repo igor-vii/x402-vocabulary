@@ -25,6 +25,7 @@ Each definition is shown with its author.
 |---|---|---|
 | **The unit measured** | Listing: one endpoint URL as submitted or imported, in canonical form, query string included. | Route: a path on a host, called with a stated method. A URL that quotes on GET and on POST is two routes. |
 | **Live** | Verified: three consecutive unpaid calls answered with a quote. Failing: five consecutive failures. Blocked answers and 400/422 count neither way. | Each reading is classed on its own. A summary is a count of readings over a stated period. |
+| **Time limit for the unpaid call** | 5 seconds. | 10 seconds. |
 
 ## 2. Principles
 
@@ -46,7 +47,7 @@ What instruments hold to when they class a call and publish a result.
 
 | No. | Failure mode | Definition |
 |---|---|---|
-| 1.1 | **No answer** | The call got no reply in time: the name did not resolve, the connection failed, the TLS handshake failed, or no reply came within 5 seconds of the unpaid call. |
+| 1.1 | **No answer** | The call got no reply in time: the name did not resolve, the connection failed, the TLS handshake failed, or no reply came within the instrument's stated time limit. |
 | 1.2 | **Not payment-gated** | The route answers without asking for payment. |
 | 1.3 | **Unreadable payment request** | A 402 whose payment terms cannot be read. |
 | 1.4 | **Terms not buyable** | The terms can be read and the buyer cannot meet them: the scheme, network or asset is unsupported, or the route sells on a testnet. A route that offers only `upto` (pay up to a stated maximum, charged by use), to a buyer that pays only `exact`, is this failure, on the buyer's side (principle 4). |
